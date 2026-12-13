@@ -1,192 +1,55 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic homepage of Chen Yijing. Research in financial resource allocation, digital finance, and financial risk.">
-  <title>Chen Yijing | Academic Homepage</title>
-  <style>
-    :root {
-      --ink: #17253a;
-      --muted: #617086;
-      --accent: #234f78;
-      --accent-soft: #eaf1f7;
-      --line: #e3e9ef;
-      --paper: #ffffff;
-      --bg: #f6f8fb;
-      --max: 1080px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .topbar {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(255,255,255,.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav {
-      max-width: var(--max); margin: auto; padding: 0 28px;
-      min-height: 66px; display: flex; align-items: center;
-      justify-content: space-between; gap: 18px;
-    }
-    .brand { font-weight: 700; letter-spacing: .01em; white-space: nowrap; }
-    .navlinks { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
-    .navlinks a { color: #40516a; font-size: 14px; }
-    .lang {
-      border: 1px solid #cbd6e1; background: #fff; color: var(--accent);
-      border-radius: 6px; padding: 7px 11px; cursor: pointer; font-weight: 600;
-    }
-    .wrap { max-width: var(--max); margin: 42px auto 70px; padding: 0 28px; }
-    .hero {
-      display: grid; grid-template-columns: 1.45fr .75fr; gap: 38px;
-      background: var(--paper); border: 1px solid var(--line);
-      border-radius: 14px; padding: 48px; box-shadow: 0 8px 28px rgba(25,45,70,.045);
-    }
-    .eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
-    h1 { margin: 10px 0 8px; font-size: clamp(34px, 5vw, 48px); line-height: 1.15; letter-spacing: -.035em; }
-    .role { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
-    .intro { max-width: 690px; color: #40516a; margin: 0; }
-    .profilebox {
-      align-self: center; justify-self: end; width: 210px; height: 210px;
-      border-radius: 50%; display: grid; place-items: center;
-      background: linear-gradient(145deg, #e8eff6, #d5e1ed);
-      border: 8px solid #f7f9fb; color: var(--accent);
-      font-size: 58px; font-weight: 700; letter-spacing: -.06em;
-    }
-    .interests { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 25px; }
-    .tag { background: var(--accent-soft); color: #315779; padding: 6px 11px; border-radius: 99px; font-size: 13px; }
-    .section {
-      margin-top: 24px; padding: 34px 40px; background: var(--paper);
-      border: 1px solid var(--line); border-radius: 12px;
-    }
-    .section h2 { margin: 0 0 18px; font-size: 22px; letter-spacing: -.02em; }
-    .section p { color: #46566b; margin: 8px 0; }
-    .item { padding: 15px 0; border-top: 1px solid var(--line); }
-    .item:first-of-type { border-top: 0; padding-top: 0; }
-    .item-title { font-weight: 650; color: var(--ink); }
-    .item-meta { color: var(--muted); font-size: 14px; margin-top: 3px; }
-    .note { color: var(--muted); font-size: 14px; }
-    .footer { text-align: center; color: #8793a3; font-size: 13px; padding: 28px 0 0; }
-    [hidden] { display: none !important; }
-    @media (max-width: 760px) {
-      .nav { padding: 12px 18px; align-items: flex-start; flex-direction: column; }
-      .navlinks { gap: 12px; }
-      .wrap { margin-top: 22px; padding: 0 14px; }
-      .hero { grid-template-columns: 1fr; padding: 30px 24px; }
-      .profilebox { grid-row: 1; justify-self: start; width: 112px; height: 112px; font-size: 34px; border-width: 5px; }
-      .section { padding: 26px 23px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Chen Yijing — research in finance, publications and research resources.">
+<title>Chen Yijing | Research</title>
+<style>
+:root{color-scheme:light;--bg:#f8f9f8;--surface:#fff;--ink:#172d39;--body:#354650;--muted:#5b6b73;--line:#dbe2e2;--accent:#21635e;--soft:#eaf2ef;--hover:#f2f6f4;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--mono:ui-monospace,Consolas,monospace}
+html[data-theme=dark]{color-scheme:dark;--bg:#142024;--surface:#1c2b30;--ink:#ecf2f1;--body:#d4dfdf;--muted:#a8b9bd;--line:#34494e;--accent:#9bd0c3;--soft:#243c3d;--hover:#26373b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--body);font:15px/1.7 var(--sans);-webkit-font-smoothing:antialiased}a{color:var(--accent);text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}button:disabled{cursor:default}button:hover,a:hover{color:var(--accent)}[hidden]{display:none!important}.skip{position:absolute;left:12px;top:-60px;background:var(--surface);padding:8px 12px;z-index:10}.skip:focus{top:8px}
+.header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.header-inner{max-width:1200px;margin:auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:30px;min-height:72px}.brand{display:flex;gap:12px;align-items:center;color:var(--ink);font-size:14px;font-weight:650;white-space:nowrap}.mark{width:33px;height:33px;border:1px solid var(--line);display:grid;place-items:center;color:var(--accent);font:15px var(--serif);letter-spacing:-.06em}.header-right{display:flex;align-items:center;gap:25px}.nav{display:flex;align-items:center;gap:25px;font-size:13px}.nav a{padding:24px 0 22px;border-bottom:2px solid transparent;color:var(--muted);white-space:nowrap}.nav a.active,.nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}.theme{width:35px;height:35px;border:1px solid var(--line);background:var(--surface);border-radius:50%;display:grid;place-items:center;color:var(--muted)}.theme svg{width:17px;height:17px}.theme:hover{background:var(--soft)}
+.shell{max-width:1200px;margin:0 auto;padding:0 40px}.hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,.9fr);gap:62px;padding:56px 0 42px;border-bottom:1px solid var(--line);align-items:center}.kicker,.eyebrow{font:11px/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--accent);font-weight:600}.kicker{display:flex;align-items:center;gap:10px;margin:0 0 17px}.kicker:before{content:'';width:23px;height:1px;background:var(--accent)}h1{font:normal clamp(48px,6vw,72px)/1.05 var(--serif);letter-spacing:-.045em;margin:0 0 17px;color:var(--ink)}.affiliation{font-size:15px;color:var(--muted);margin:0;line-height:1.65}.affiliation strong{font-weight:600;color:var(--body)}.intro{max-width:600px;margin:23px 0 0;font-size:16px;line-height:1.7}.focus{border-left:1px solid var(--line);padding:6px 0 6px 32px}.focus h2{font-size:13px;letter-spacing:.02em;color:var(--muted);font-weight:500;margin:0 0 12px}.focus ul{list-style:none;margin:0;padding:0}.focus li{display:flex;align-items:center;gap:13px;color:var(--ink);font:normal 20px/1.5 var(--serif);padding:11px 0;border-bottom:1px solid var(--line)}.focus li:last-child{border:0}.focus .num{font:11px var(--mono);color:var(--accent)}
+.section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;padding:34px 0;border-bottom:1px solid var(--line)}.section-label .eyebrow{display:block;margin-bottom:7px}.section-label h2{font:normal 27px/1.2 var(--serif);letter-spacing:-.025em;color:var(--ink);margin:0}.section-label p{font-size:12px;color:var(--muted);margin:10px 0 0}.section-body{min-width:0}.filterbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}.filters{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);padding:5px 13px;border-radius:4px;background:transparent;color:var(--muted);font-size:12px;line-height:1.6}.filter[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:var(--soft);font-weight:600}.filter:hover{background:var(--soft)}.count{color:var(--muted);font:11px var(--mono);white-space:nowrap}.papers{list-style:none;padding:0;margin:0}.entry{display:grid;grid-template-columns:50px minmax(0,1fr) auto;gap:16px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line)}.entry:last-child{border:0}.year{color:var(--accent);font:12px/1.9 var(--mono);padding-top:1px}.paper-title{margin:0;color:var(--ink);font-size:16px;line-height:1.5;font-weight:600;letter-spacing:-.01em}.authors{margin:5px 0 2px;font-size:13px;color:var(--muted);line-height:1.5}.authors strong{font-weight:600;color:var(--body)}.journal{margin:2px 0 0;font-size:13px;line-height:1.5;color:var(--body)}.journal em{font-family:var(--serif);font-size:15px;color:var(--accent)}.cite{display:flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:5px 9px;font-size:11px;color:var(--muted);white-space:nowrap}.cite svg{width:13px;height:13px}.cite:hover{background:var(--soft);border-color:var(--accent)}.note{font-size:12px;color:var(--muted);line-height:1.6;margin:15px 0 0}.placeholder{border-left:2px solid var(--line);padding:7px 0 7px 18px;margin:3px 0;color:var(--muted);font-size:14px}.resource-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}.resource{padding:12px 13px;background:var(--surface);border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;gap:5px}.resource svg{width:18px;height:18px;color:var(--accent)}.resource span{font-size:12px;font-weight:550;color:var(--body)}.foot{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:24px 0 30px;color:var(--muted);font-size:12px}.foot a{font-size:12px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(max-width:850px){.header-inner,.shell{padding-left:25px;padding-right:25px}.hero{gap:28px;padding-top:42px}.focus{padding-left:22px}.section{grid-template-columns:150px minmax(0,1fr);gap:24px}.header-right,.nav{gap:16px}.entry{gap:10px;grid-template-columns:42px minmax(0,1fr) auto}}
+@media(max-width:620px){html{scroll-padding-top:115px}.header-inner{display:block;position:relative;padding-top:13px;min-height:0}.header-right{display:block}.brand{padding-right:48px}.theme{position:absolute;right:25px;top:12px}.nav{gap:18px;overflow-x:auto}.nav a{padding:12px 0 10px;font-size:12px}.hero{grid-template-columns:1fr;gap:27px;padding:36px 0 28px}.focus{border-left:0;border-top:1px solid var(--line);padding:17px 0 0}.focus li{font-size:18px;padding:7px 0}.section{grid-template-columns:1fr;gap:17px;padding:26px 0}.section-label p{display:none}.section-label h2{font-size:26px}.entry{grid-template-columns:36px minmax(0,1fr);gap:7px 10px;padding:17px 0}.cite{grid-column:2;justify-self:start}.paper-title{font-size:15px}.resource-list{grid-template-columns:1fr}.resource{flex-direction:row;align-items:center;gap:10px}.foot{align-items:flex-start}.shell,.header-inner{padding-left:20px;padding-right:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.paper-links{display:flex;gap:12px;flex-wrap:wrap;margin:7px 0 0;font-size:12px;line-height:1.5}.paper-links a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.paper-links a:hover{color:var(--ink)}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <nav class="nav">
-      <div class="brand">Chen Yijing</div>
-      <div class="navlinks">
-        <a href="#about"><span class="en">About</span><span class="zh" hidden>个人简介</span></a>
-        <a href="#publications"><span class="en">Publications</span><span class="zh" hidden>已发表论文</span></a>
-        <a href="#working-papers"><span class="en">Working Papers</span><span class="zh" hidden>工作论文</span></a>
-        <a href="#research"><span class="en">Research</span><span class="zh" hidden>研究项目</span></a>
-        <a href="#data"><span class="en">Data</span><span class="zh" hidden>数据资源</span></a>
-        <a href="#cv">CV</a>
-        <button class="lang" id="langToggle" type="button">中文</button>
-      </div>
-    </nav>
-  </header>
-
-  <main class="wrap">
-    <section class="hero" id="about">
-      <div>
-        <div class="eyebrow"><span class="en">Academic Homepage</span><span class="zh" hidden>个人学术主页</span></div>
-        <h1>Chen Yijing</h1>
-        <p class="role">
-          <span class="en">Ph.D. Candidate in Finance · Zhongnan University of Economics and Law</span>
-          <span class="zh" hidden>中南财经政法大学金融学专业博士研究生</span>
-        </p>
-        <p class="intro en">
-          My research focuses on financial resource allocation, digital finance, and financial risk.
-          This website presents my academic work, ongoing research, and research data resources.
-        </p>
-        <p class="intro zh" hidden>
-          主要研究领域包括金融资源配置、数字金融与金融风险。本网站用于展示个人学术成果、工作论文、研究项目及科研数据资源。
-        </p>
-        <div class="interests">
-          <span class="tag"><span class="en">Financial Resource Allocation</span><span class="zh" hidden>金融资源配置</span></span>
-          <span class="tag"><span class="en">Digital Finance</span><span class="zh" hidden>数字金融</span></span>
-          <span class="tag"><span class="en">Financial Risk</span><span class="zh" hidden>金融风险</span></span>
-        </div>
-      </div>
-      <div class="profilebox" aria-label="CY monogram">CY</div>
-    </section>
-
-    <section class="section" id="publications">
-      <h2><span class="en">Publications</span><span class="zh" hidden>已发表论文</span></h2>
-      <p class="note en">Selected publications and publication details will be added here.</p>
-      <p class="note zh" hidden>此处将陆续更新已发表论文、作者信息、期刊信息及论文链接。</p>
-    </section>
-
-    <section class="section" id="working-papers">
-      <h2><span class="en">Working Papers</span><span class="zh" hidden>工作论文</span></h2>
-      <p class="note en">Working papers, manuscripts under review, and ongoing projects will be listed here when ready for public display.</p>
-      <p class="note zh" hidden>此处将展示适合公开的工作论文及研究进展。尚未公开的稿件不会自动展示或提供下载。</p>
-    </section>
-
-    <section class="section" id="research">
-      <h2><span class="en">Research</span><span class="zh" hidden>研究项目</span></h2>
-      <div class="item">
-        <div class="item-title"><span class="en">Financial Resource Allocation and Misallocation</span><span class="zh" hidden>金融资源配置与错配</span></div>
-        <div class="item-meta"><span class="en">Research interests</span><span class="zh" hidden>研究方向</span></div>
-      </div>
-      <div class="item">
-        <div class="item-title"><span class="en">Production Networks and the Transmission of Misallocation</span><span class="zh" hidden>生产网络与资源配置扭曲传导</span></div>
-        <div class="item-meta"><span class="en">Research interests</span><span class="zh" hidden>研究方向</span></div>
-      </div>
-      <div class="item">
-        <div class="item-title"><span class="en">Digital Finance and Financial Risk</span><span class="zh" hidden>数字金融与金融风险</span></div>
-        <div class="item-meta"><span class="en">Research interests</span><span class="zh" hidden>研究方向</span></div>
-      </div>
-    </section>
-
-    <section class="section" id="data">
-      <h2><span class="en">Data Repository</span><span class="zh" hidden>科研数据资源库</span></h2>
-      <p class="en">This section will provide documentation and download links for datasets that are cleared for public release.</p>
-      <p class="zh" hidden>此处将整理可公开发布的数据集，并提供数据说明、变量定义、整理文档及下载入口。</p>
-      <p class="note en">Restricted, licensed, confidential, or unpublished research data will not be uploaded to this public website.</p>
-      <p class="note zh" hidden>受商业许可、保密要求或尚未公开研究约束的数据，不会上传至公开网站。</p>
-    </section>
-
-    <section class="section" id="cv">
-      <h2>CV</h2>
-      <p class="en">An academic CV will be made available here.</p>
-      <p class="zh" hidden>个人学术简历将在此处提供。</p>
-      <p class="note en">The CV download link will be added after the document is prepared.</p>
-      <p class="note zh" hidden>待简历文件准备完成后，将在此处添加下载链接。</p>
-    </section>
-
-    <div class="footer">© <span id="year"></span> Chen Yijing · Academic Homepage</div>
-  </main>
-
-  <script>
-    const toggle = document.getElementById('langToggle');
-    let language = 'en';
-    function setLanguage(next) {
-      language = next;
-      document.querySelectorAll('.en').forEach(el => el.hidden = next !== 'en');
-      document.querySelectorAll('.zh').forEach(el => el.hidden = next !== 'zh');
-      toggle.textContent = next === 'en' ? '中文' : 'English';
-      document.documentElement.lang = next === 'en' ? 'en' : 'zh-CN';
-    }
-    toggle.addEventListener('click', () => setLanguage(language === 'en' ? 'zh' : 'en'));
-    document.getElementById('year').textContent = new Date().getFullYear();
-    setLanguage('en');
-  </script>
+<a class="skip" href="#about">Skip to content</a>
+<header class="header"><div class="header-inner"><a class="brand" href="#about"><span class="mark" aria-hidden="true">CY</span><span>Chen Yijing</span></a><div class="header-right"><nav class="nav" aria-label="Main navigation"><a href="#about" class="active" aria-current="location">About</a><a href="#publications">Publications</a><a href="#working">Working Papers</a><a href="#resources">Resources</a></nav><button type="button" class="theme" id="theme" aria-label="Switch to dark theme" title="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M20.7 15.4A9 9 0 0 1 8.6 3.3 9 9 0 1 0 20.7 15.4Z"/></svg></button></div></div></header>
+<main class="shell">
+<section class="hero" id="about"><div><p class="kicker">Academic homepage</p><h1>Chen Yijing</h1><p class="affiliation"><strong>Ph.D. student in Finance</strong><br>School of Finance, Zhongnan University of Economics and Law</p><p class="intro">My research interests include financial resource allocation, digital finance, and financial risk.</p></div><aside class="focus" aria-label="Research interests"><h2>Research interests</h2><ul><li><span class="num">01</span>Financial resource allocation</li><li><span class="num">02</span>Digital finance</li><li><span class="num">03</span>Financial risk</li></ul></aside></section>
+<section class="section" id="publications"><div class="section-label"><span class="eyebrow">01 / Research</span><h2>Publications</h2><p>Journal articles</p></div><div class="section-body"><div class="filterbar"><div class="filters" role="group" aria-label="Filter publications by year"><button class="filter" type="button" data-year="all" aria-pressed="true">All years</button><button class="filter" type="button" data-year="2026" aria-pressed="false">2026</button><button class="filter" type="button" data-year="2025" aria-pressed="false">2025</button><button class="filter" type="button" data-year="2024" aria-pressed="false">2024</button><button class="filter" type="button" data-year="2022" aria-pressed="false">2022</button></div><span class="count" id="count" aria-live="polite">5 articles</span></div>
+<ol class="papers">
+<li class="entry" data-year="2026"><span class="year">2026</span><div class="paper-content"><h3 class="paper-title">Financial Resource Misallocation, Transmission through Production Networks, and Risk in Real-Sector Industries</h3><p class="authors">Wei Li, Zhigang Ouyang, <strong>Yijing Chen</strong>, Feng Zhu.</p><p class="journal"><em>Systems Engineering — Theory &amp; Practice</em>, 46(10), 4149–4176.</p><p class="paper-links"><a class="doi-link" href="https://doi.org/10.12011/SETP2024-1749" target="_blank" rel="noopener noreferrer">DOI ↗</a></p></div><button class="cite" type="button" aria-label="Copy citation for Financial Resource Misallocation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg><span>Copy citation</span></button></li>
+<li class="entry" data-year="2025"><span class="year">2025</span><div class="paper-content"><h3 class="paper-title">Party Committee Leadership and Corporate ESG Performance: Evidence from Dual Entry and Cross-Appointment</h3><p class="authors">Qinghua Song, Linlin Zheng, <strong>Yijing Chen</strong>.</p><p class="journal"><em>Political Economy Review</em>, 16(1), 108–138.</p><p class="paper-links"><a class="journal-link" href="http://crpe.ruc.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=1142" target="_blank" rel="noopener noreferrer">Article page ↗</a></p></div><button class="cite" type="button" aria-label="Copy citation for Party Committee Leadership"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg><span>Copy citation</span></button></li>
+<li class="entry" data-year="2024"><span class="year">2024</span><div class="paper-content"><h3 class="paper-title">Financial Resource Allocation Efficiency and Total Factor Productivity in Chinese Manufacturing</h3><p class="authors">Zhigang Ouyang, <strong>Yijing Chen</strong>, Xi Chen.</p><p class="journal"><em>Management World</em>, 40(4), 96–128.</p><p class="paper-links"><a class="doi-link" href="https://doi.org/10.19744/j.cnki.11-1235/f.2024.0050" target="_blank" rel="noopener noreferrer">DOI ↗</a></p></div><button class="cite" type="button" aria-label="Copy citation for Financial Resource Allocation Efficiency"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg><span>Copy citation</span></button></li>
+<li class="entry" data-year="2024"><span class="year">2024</span><div class="paper-content"><h3 class="paper-title">The Impact of Bank Digital Transformation on Corporate Debt Allocation Efficiency</h3><p class="authors">Zhigang Ouyang, <strong>Yijing Chen</strong>, Bojun Wang.</p><p class="journal"><em>Modern Finance Research</em>, 29(12), 24–35.</p><p class="paper-links"><a class="doi-link" href="https://doi.org/10.16529/j.cnki.11-4613/f.2024.12.003" target="_blank" rel="noopener noreferrer">DOI ↗</a></p></div><button class="cite" type="button" aria-label="Copy citation for Bank Digital Transformation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg><span>Copy citation</span></button></li>
+<li class="entry" data-year="2022"><span class="year">2022</span><div class="paper-content"><h3 class="paper-title">The Impact of Economic Policy Uncertainty on Household Risky Asset Allocation</h3><p class="authors">Qi An, <strong>Yijing Chen</strong>, Wanying Wang.</p><p class="journal"><em>Modern Business</em>, (9), 87–92.</p><p class="paper-links"><a class="doi-link" href="https://doi.org/10.14097/j.cnki.5392/2022.09.034" target="_blank" rel="noopener noreferrer">DOI ↗</a></p></div><button class="cite" type="button" aria-label="Copy citation for Economic Policy Uncertainty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg><span>Copy citation</span></button></li>
+</ol><p class="note">All listed articles were published in Chinese. English titles and journal names are provided for reference.</p><span id="copy-status" class="sr-only" aria-live="polite"></span></div></section>
+<section class="section" id="working"><div class="section-label"><span class="eyebrow">02 / Research</span><h2>Working Papers</h2></div><div class="section-body"><p class="placeholder">Working papers will be listed here when available for public release.</p></div></section>
+<section class="section" id="resources"><div class="section-label"><span class="eyebrow">03 / Materials</span><h2>Research Resources</h2></div><div class="section-body"><p class="placeholder">Data documentation, code, and replication materials will be added as they become available for public release.</p><div class="resource-list" aria-label="Planned resource categories"><div class="resource"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg><span>Data documentation</span></div><div class="resource"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg><span>Research code</span></div><div class="resource"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM15 3v5h4M8 12h8M8 16h8"/></svg><span>Replication materials</span></div></div></div></section>
+<footer class="foot"><span>Chen Yijing · Academic homepage</span><a href="#about">Back to top ↑</a></footer>
+</main>
+<script>
+(()=>{'use strict';
+const root=document.documentElement,theme=document.getElementById('theme');
+const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M20.7 15.4A9 9 0 0 1 8.6 3.3 9 9 0 1 0 20.7 15.4Z"/></svg>';
+const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>';
+function setTheme(next){root.dataset.theme=next;theme.innerHTML=next==='dark'?sun:moon;theme.setAttribute('aria-label',next==='dark'?'Switch to light theme':'Switch to dark theme');}
+let stored;try{stored=localStorage.getItem('cy-homepage-theme')}catch(e){};setTheme(stored==='dark'?'dark':'light');theme.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';setTheme(next);try{localStorage.setItem('cy-homepage-theme',next)}catch(e){}});
+const filters=[...document.querySelectorAll('.filter')],papers=[...document.querySelectorAll('.entry')],count=document.getElementById('count');
+filters.forEach(button=>button.addEventListener('click',()=>{const year=button.dataset.year;let n=0;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));papers.forEach(p=>{p.hidden=year!=='all'&&p.dataset.year!==year;if(!p.hidden)n++});count.textContent=n+(n===1?' article':' articles');}));
+async function copyText(text){try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(text);return true}}catch(e){}const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok;}
+const status=document.getElementById('copy-status');document.querySelectorAll('.cite').forEach(button=>button.addEventListener('click',async()=>{const p=button.closest('.entry'),s=button.querySelector('span');const doi=p.querySelector('.doi-link, .journal-link');const citation=`${p.querySelector('.authors').textContent} (${p.dataset.year}). ${p.querySelector('.paper-title').textContent}. ${p.querySelector('.journal').textContent}${doi?' '+doi.href:''}`;const ok=await copyText(citation);button.focus();s.textContent=ok?'Copied':'Copy citation';status.textContent=ok?'Citation copied.':'Clipboard unavailable.';if(!ok)window.prompt('Copy this reference citation:',citation);clearTimeout(button._timer);button._timer=setTimeout(()=>s.textContent='Copy citation',1600);}));
+const nav=[...document.querySelectorAll('.nav a')],sections=nav.map(a=>document.querySelector(a.getAttribute('href')));let pending=false;
+function syncNav(){let current=sections[0];const offset=document.querySelector('.header').getBoundingClientRect().height+40;for(const section of sections){if(section.getBoundingClientRect().top<=offset)current=section;}if(window.scrollY>0&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-3)current=sections[sections.length-1];nav.forEach(a=>{const active=a.hash==='#'+current.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});pending=false;}
+function schedule(){if(!pending){pending=true;requestAnimationFrame(syncNav)}}window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);syncNav();
+})();
+</script>
 </body>
 </html>
